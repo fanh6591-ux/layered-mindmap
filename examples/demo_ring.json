@@ -1,0 +1,339 @@
+{
+ "title": "示例：熬夜的恶性循环（环形主干）",
+ "footer": "layered-mindmap demo",
+ "width": 3400,
+ "row0": 2800,
+ "rowh": 330,
+ "base": {
+  "title": "身体需要恢复",
+  "subtitle": "睡眠不是奖励，是维修"
+ },
+ "base_kids": [
+  "ayie"
+ ],
+ "base_labels": {
+  "ayie": "欠了债"
+ },
+ "ring_circle": {
+  "nodes": [
+   "ayie",
+   "pilao",
+   "kafei",
+   "xinji",
+   "jiaolv"
+  ],
+  "center": [
+   1700,
+   1700
+  ],
+  "radius": 520,
+  "start": 270,
+  "clockwise": true
+ },
+ "ring": [
+  [
+   "ayie",
+   "pilao"
+  ],
+  [
+   "pilao",
+   "kafei"
+  ],
+  [
+   "kafei",
+   "xinji"
+  ],
+  [
+   "xinji",
+   "jiaolv"
+  ],
+  [
+   "jiaolv",
+   "ayie"
+  ]
+ ],
+ "categories": {
+  "loop": {
+   "fill": "#9a3a32",
+   "line": "#5c1a16",
+   "text": "#ffffff",
+   "big": true,
+   "legend": "红球：主循环"
+  },
+  "sym": {
+   "fill": "#fdeae6",
+   "line": "#b0483c"
+  },
+  "cure": {
+   "fill": "#e0f6ea",
+   "line": "#22845a"
+  },
+  "top": {
+   "fill": "#ffde8c",
+   "line": "#96600a",
+   "big": true
+  }
+ },
+ "link_sources": {
+  "ring": {
+   "color": "#9a3a32",
+   "width": 2.2,
+   "legend": "主循环（恶性循环）"
+  },
+  "c": {
+   "color": "#282c38",
+   "legend": "A 导致 B"
+  },
+  "m": {
+   "color": "#1c784c",
+   "legend": "方法：对付哪个问题"
+  }
+ },
+ "nodes": [
+  {
+   "id": "ayie",
+   "lines": [
+    "熬夜"
+   ],
+   "cat": "loop",
+   "note": "白天没时间留给自己"
+  },
+  {
+   "id": "pilao",
+   "lines": [
+    "白天",
+    "疲惫"
+   ],
+   "cat": "loop",
+   "note": "效率低"
+  },
+  {
+   "id": "kafei",
+   "lines": [
+    "咖啡",
+    "续命"
+   ],
+   "cat": "loop",
+   "note": "靠刺激撑着"
+  },
+  {
+   "id": "xinji",
+   "lines": [
+    "心悸",
+    "难眠"
+   ],
+   "cat": "loop",
+   "note": "越晚越清醒"
+  },
+  {
+   "id": "jiaolv",
+   "lines": [
+    "越躺越",
+    "焦虑"
+   ],
+   "cat": "loop",
+   "note": "怕明天崩溃"
+  },
+  {
+   "id": "shouji",
+   "lines": [
+    "睡前",
+    "刷手机"
+   ],
+   "cat": "sym",
+   "note": "再看一条",
+   "float": [
+    0.6,
+    5.2
+   ],
+   "xr": [
+    130,
+    1050
+   ]
+  },
+  {
+   "id": "duiji",
+   "lines": [
+    "工作",
+    "堆积"
+   ],
+   "cat": "sym",
+   "note": "白天做不完",
+   "float": [
+    0.6,
+    5.2
+   ],
+   "xr": [
+    2350,
+    3250
+   ]
+  },
+  {
+   "id": "qichuang",
+   "lines": [
+    "固定",
+    "起床"
+   ],
+   "cat": "cure",
+   "note": "先锚定起点",
+   "float": [
+    0.6,
+    5.2
+   ],
+   "xr": [
+    130,
+    1050
+   ]
+  },
+  {
+   "id": "wuhou",
+   "lines": [
+    "午后",
+    "不喝咖啡"
+   ],
+   "cat": "cure",
+   "note": "给夜里留余地",
+   "float": [
+    0.6,
+    5.2
+   ],
+   "xr": [
+    2350,
+    3250
+   ]
+  },
+  {
+   "id": "lipin",
+   "lines": [
+    "睡前一小时",
+    "离屏"
+   ],
+   "cat": "cure",
+   "note": "把手机放客厅",
+   "float": [
+    0.6,
+    5.2
+   ],
+   "xr": [
+    130,
+    1050
+   ]
+  },
+  {
+   "id": "daiban",
+   "lines": [
+    "写下",
+    "明天待办"
+   ],
+   "cat": "cure",
+   "note": "大脑可以下班",
+   "float": [
+    0.6,
+    5.2
+   ],
+   "xr": [
+    2350,
+    3250
+   ]
+  },
+  {
+   "id": "huifu",
+   "lines": [
+    "精力",
+    "恢复"
+   ],
+   "cat": "top",
+   "note": "早上不靠闹钟醒",
+   "float": [
+    6.2,
+    8.4
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "ayie",
+   "to": "pilao",
+   "label": "",
+   "src": "ring",
+   "kind": ">"
+  },
+  {
+   "from": "pilao",
+   "to": "kafei",
+   "label": "撑着",
+   "src": "ring",
+   "kind": ">"
+  },
+  {
+   "from": "kafei",
+   "to": "xinji",
+   "label": "",
+   "src": "ring",
+   "kind": ">"
+  },
+  {
+   "from": "xinji",
+   "to": "jiaolv",
+   "label": "",
+   "src": "ring",
+   "kind": ">"
+  },
+  {
+   "from": "jiaolv",
+   "to": "ayie",
+   "label": "回到熬夜",
+   "src": "ring",
+   "kind": ">"
+  },
+  {
+   "from": "shouji",
+   "to": "ayie",
+   "label": "",
+   "src": "c",
+   "kind": ">"
+  },
+  {
+   "from": "duiji",
+   "to": "ayie",
+   "label": "",
+   "src": "c",
+   "kind": ">"
+  },
+  {
+   "from": "qichuang",
+   "to": "ayie",
+   "label": "",
+   "src": "m",
+   "kind": ">"
+  },
+  {
+   "from": "wuhou",
+   "to": "kafei",
+   "label": "",
+   "src": "m",
+   "kind": ">"
+  },
+  {
+   "from": "lipin",
+   "to": "shouji",
+   "label": "",
+   "src": "m",
+   "kind": ">"
+  },
+  {
+   "from": "daiban",
+   "to": "jiaolv",
+   "label": "",
+   "src": "m",
+   "kind": ">"
+  },
+  {
+   "from": "qichuang",
+   "to": "huifu",
+   "label": "验收",
+   "src": "m",
+   "kind": ">"
+  }
+ ]
+}

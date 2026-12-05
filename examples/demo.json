@@ -1,0 +1,62 @@
+{
+  "title": "示例：养成稳定的写作习惯",
+  "footer": "layered-mindmap demo",
+  "base": {"title": "写作是为了想清楚", "subtitle": "不是为了发表，也不是为了被夸"},
+  "bands": [
+    {"name": "核心", "rows": [1, 1]},
+    {"name": "问题", "rows": [2, 3]},
+    {"name": "方法", "rows": [4, 5]},
+    {"name": "验收", "rows": [6, 6]}
+  ],
+  "categories": {
+    "root": {"fill": "#2c4696", "line": "#182860", "text": "#ffffff"},
+    "sym": {"fill": "#fdeae6", "line": "#b0483c"},
+    "cure": {"fill": "#e0f6ea", "line": "#22845a"},
+    "ext": {"fill": "#eee4fc", "line": "#7048ac", "legend": "紫球：外部方法"}
+  },
+  "link_sources": {
+    "c": {"color": "#282c38", "legend": "A 导致 B"},
+    "m": {"color": "#1c784c", "legend": "方法：对付哪个问题"},
+    "x": {"color": "#7a4cbe", "legend": "外部方法"}
+  },
+  "badges": {"硬": {"color": "#d66428", "legend": "最难改的一环"}},
+  "base_kids": ["haoqi", "biaoda", "fankui"],
+  "base_labels": {"haoqi": "想弄明白", "biaoda": "想说出来", "fankui": "想被读到"},
+  "ring": [["tuoyan", "huaiyi"], ["huaiyi", "wanmei"], ["wanmei", "shangao"], ["shangao", "tuoyan"]],
+  "nodes": [
+    {"id": "haoqi", "title": "好奇", "cat": "root", "row": 1},
+    {"id": "biaoda", "title": "表达欲", "cat": "root", "row": 1},
+    {"id": "fankui", "title": "反馈", "cat": "root", "row": 1},
+    {"id": "tuoyan", "title": "拖延", "cat": "sym", "row": 2, "note": "一直在准备", "badge": "硬"},
+    {"id": "huaiyi", "lines": ["自我", "怀疑"], "cat": "sym", "row": 2, "note": "写出来不如想的"},
+    {"id": "wanmei", "lines": ["完美", "主义"], "cat": "sym", "row": 2, "note": "第一句改十遍"},
+    {"id": "shangao", "lines": ["删稿", "重写"], "cat": "sym", "row": 2, "note": "越改越不想碰"},
+    {"id": "kuchu", "lines": ["灵感", "枯竭"], "cat": "sym", "row": 3, "note": "没东西可写"},
+    {"id": "jiaolv", "lines": ["发布", "焦虑"], "cat": "sym", "row": 3, "note": "怕被看到"},
+    {"id": "bijiao", "title": "比较", "cat": "sym", "row": 3, "note": "看别人写得多好"},
+    {"id": "meishijian", "lines": ["没有", "整块时间"], "cat": "sym", "row": 3, "note": "总被打断"},
+    {"id": "lanao", "lines": ["先写", "烂稿"], "cat": "cure", "float": [1.9, 4.6], "note": "允许第一版很差"},
+    {"id": "ershizi", "lines": ["每天", "200 字"], "cat": "cure", "float": [1.9, 4.6], "note": "门槛低到不会失败"},
+    {"id": "shiduan", "lines": ["固定", "时段"], "cat": "cure", "float": [1.9, 4.6], "note": "同一时间同一地点"},
+    {"id": "duzhe", "lines": ["读者", "画像"], "cat": "cure", "float": [1.9, 4.6], "note": "写给一个具体的人"},
+    {"id": "xiaofanwei", "lines": ["小范围", "先发"], "cat": "cure", "float": [1.9, 4.6], "note": "先发给三个朋友"},
+    {"id": "dazi", "lines": ["写作", "搭子"], "cat": "cure", "float": [1.9, 4.6], "note": "互相催更"},
+    {"id": "suiji", "lines": ["素材", "随手记"], "cat": "cure", "float": [1.9, 4.6], "note": "灵感先存起来"},
+    {"id": "keyi", "lines": ["刻意", "练习"], "cat": "ext", "row": 4, "note": "拆小技能单练"},
+    {"id": "fupan", "title": "周复盘", "cat": "cure", "row": 5, "note": "看数据不看感觉"},
+    {"id": "fachu", "title": "发出去", "cat": "top", "row": 6, "note": "一篇完整的文章"}
+  ],
+  "links": [
+    {"from": "tuoyan", "to": "huaiyi"}, {"from": "huaiyi", "to": "wanmei"}, {"from": "wanmei", "to": "shangao"},
+    {"from": "shangao", "to": "tuoyan", "label": "回到拖延"},
+    {"from": "haoqi", "to": "kuchu", "label": "枯竭时"}, {"from": "biaoda", "to": "tuoyan"},
+    {"from": "fankui", "to": "jiaolv"}, {"from": "fankui", "to": "bijiao"},
+    {"from": "wanmei", "to": "meishijian"},
+    {"from": "lanao", "to": "wanmei", "src": "m"}, {"from": "ershizi", "to": "tuoyan", "src": "m"},
+    {"from": "shiduan", "to": "meishijian", "src": "m"}, {"from": "duzhe", "to": "jiaolv", "src": "m"},
+    {"from": "xiaofanwei", "to": "jiaolv", "src": "m"}, {"from": "dazi", "to": "tuoyan", "src": "m"},
+    {"from": "suiji", "to": "kuchu", "src": "m"}, {"from": "keyi", "to": "lanao", "src": "x"},
+    {"from": "fupan", "to": "fachu", "src": "m", "label": "验收"}, {"from": "xiaofanwei", "to": "fupan", "src": "m"},
+    {"from": "ershizi", "to": "fupan", "src": "m"}
+  ]
+}
